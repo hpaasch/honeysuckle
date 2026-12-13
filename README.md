@@ -20,11 +20,5 @@ Static author site for *Honeysuckle Girl* by Carolyn Callison Murray. A single `
 ## honeysucklegirl.com
 In Namecheap, add a **URL Redirect Record** with host `@`, pointing permanently (301) to `https://carolyncallisonmurray.com`. Add the same for `www`.
 
-## Copy to confirm with Carolyn
-- The "The book" description is drafted from the Grand Strand review and the back-cover blurbs.
-- The tagline changes the first "learn" to "uncover" to avoid repeating the word.
-- The praise quotes are trimmed. Make sure she's happy with the cuts.
-- The email address is left off for now. To add it later, put a mailto link in the footer.
-
 ## Images
 Photos were resized for the web and had their metadata stripped (no GPS). If you add new photos, strip them too: `exiftool -all= file.jpg`.
